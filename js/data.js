@@ -36,6 +36,24 @@ const categorias = [
     promoCompreXValidade: "",
   },
   {
+    id: "cts",
+    nome: "Academia - CTS",
+    nomeMenu: "CTS",
+    mostrarNoMenu: true,
+    cupomAtivo: false,
+    cupomPorcentagem: 0,
+    cupomCodigo: "",
+    cupomValidade: "",
+    cupomMensagemTag: "",
+    cupomOcultarTag: false,
+    promoCompreXAtivo: false,
+    promoCompreXQtd: 2,
+    promoCompreXPreco: 0.01,
+    promoCompreXMensagemTag: "",
+    promoCompreXOcultarTag: false,
+    promoCompreXValidade: "",
+  },
+  {
     id: "podologia",
     nome: "Podologia - Ana Antunes",
     nomeMenu: "Podologia",
@@ -1110,7 +1128,7 @@ const produtos = [
     destaque: false,
     mostrarlancamento: false,
     mostrarVideo: false,
-    textoParcelamento: "🎟️ Cupom válido no carrinho. 💳 Consulte parcelamento no checkout",
+    textoParcelamento: "🎟�� Cupom válido no carrinho. 💳 Consulte parcelamento no checkout",
     cupomAtivo: false,
     cupomPorcentagem: 0,
     cupomCodigo: "",
@@ -1171,7 +1189,7 @@ const produtos = [
       oQueE: "<p>Sweet Beet 500mg é formulado com extrato seco de beterraba, ingrediente naturalmente rico em nitratos, vitaminas e compostos antioxidantes. Sua composição concentra os componentes naturais da beterraba em uma apresentação prática em cápsulas.</p><p>O produto é utilizado como auxiliar no <strong>suporte à circulação e à oxigenação</strong>, contribuindo também para aspectos relacionados à saúde cardiovascular, ao metabolismo e à digestão. Por suas características, pode fazer parte de uma rotina voltada ao bem-estar e à prática de atividades físicas.</p><p>É recomendado para adultos que buscam <strong>suporte à circulação, oxigenação e desempenho físico</strong>, especialmente dentro de uma rotina que inclua alimentação equilibrada e atividade física. Pessoas que utilizam medicamentos para pressão arterial ou que possuem condições específicas de saúde devem consultar um profissional habilitado antes do uso.</p>",
       composicao: "<p><strong>Cada 1 cápsula contém:</strong></p>\n<ul>\n<li>Sweet Beet (Beterraba Extrato Seco) — 500mg</li>\n<li>Excipiente q.s.p 1cápsula</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Tomar <strong>1 cápsula ao dia</strong>, preferencialmente com uma refeição, ou conforme orientação profissional.</p>",
-      advertencias: "<p>Pessoas com hipersensibilidade à substância não devem fazer uso do produto. Em caso de hipersensibilidade, recomenda-se descontinuar o uso e consultar o médico. A beterraba pode ocasionar alteração temporária na coloração da urina ou das fezes, geralmente sem gravidade.</p><p>Pode haver interação com medicamentos para pressão alta, pois os nitratos presentes na beterraba podem potencializar seus efeitos. Nesses casos, consulte o médico antes de utilizar o produto. Não use com o prazo de validade vencido. Manter em temperatura ambiente, entre 15 e 30��C, protegido da luz, do calor e da umidade e fora do alcance das crianças.</p><p>Mulheres grávidas não devem utilizar o produto sem orientação médica. O uso durante o período de amamentação não é recomendado. Este produto não deve ser utilizado por menores de 18 anos sem orientação médica. Siga corretamente o modo de usar e, caso os sintomas não desapareçam, procure orientação médica. Imagens meramente ilustrativas.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
+      advertencias: "<p>Pessoas com hipersensibilidade à substância não devem fazer uso do produto. Em caso de hipersensibilidade, recomenda-se descontinuar o uso e consultar o médico. A beterraba pode ocasionar alteração temporária na coloração da urina ou das fezes, geralmente sem gravidade.</p><p>Pode haver interação com medicamentos para pressão alta, pois os nitratos presentes na beterraba podem potencializar seus efeitos. Nesses casos, consulte o médico antes de utilizar o produto. Não use com o prazo de validade vencido. Manter em temperatura ambiente, entre 15 e 30ºC, protegido da luz, do calor e da umidade e fora do alcance das crianças.</p><p>Mulheres grávidas não devem utilizar o produto sem orientação médica. O uso durante o período de amamentação não é recomendado. Este produto não deve ser utilizado por menores de 18 anos sem orientação médica. Siga corretamente o modo de usar e, caso os sintomas não desapareçam, procure orientação médica. Imagens meramente ilustrativas.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
     destaque: false,
     mostrarlancamento: false,
@@ -1292,7 +1310,7 @@ const produtos = [
   {
     id: "54",
     nome: "Menopausa / Climáterio - 30 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 90.00,
     imagem: "assets/img/menopausa-climaterio.png",
     videos: [
@@ -1358,7 +1376,7 @@ const produtos = [
   {
     id: "56",
     nome: "TESTO BLACK FEMME - 60 Cápsulas",
-    categoria: "desempenhofisico",
+    categoria: "cts",
     preco: 70.00,
     imagem: "assets/img/testo-black-femme-60-capsulas.png",
     videos: [
@@ -1369,7 +1387,7 @@ const produtos = [
       oQueE: "<p>Testo Black Femme é um suplemento em cápsulas composto por Feno Grego, Selenoforce, Maca Peruana, Arginina Cloridrato, Picolinato de Cromo e Ginseng Panax, desenvolvido para integrar uma rotina de cuidados voltada à <strong>energia, vitalidade e desempenho</strong>.</p><p>Sua finalidade está relacionada ao suporte aos níveis de testosterona, ao aumento do fluxo sanguíneo e ao desempenho físico e sexual, conforme a finalidade informada para o produto. Sua utilização deve ser associada a hábitos de vida equilibrados e prática regular de exercícios.</p><p>De acordo com as informações fornecidas, o produto é destinado a <strong>adultos</strong> que buscam complementar sua rotina de suplementação com foco em vitalidade, desempenho físico e sexual e desenvolvimento muscular. Recomenda-se acompanhamento médico antes de iniciar a suplementação.</p>",
       composicao: "<ul>\n<li>FENO GREGO EXTRATO — 125MG</li>\n<li>SELENOFORCE — 12,5MCG</li>\n<li>MACA PERUANA — 150MG</li>\n<li>ARGINA CLORIDRATO — 150MG</li>\n<li>PICOLINATO DE CROMO — 75MCG</li>\n<li>GINSENG PANAX — 100MG</li>\n</ul><p><strong>Apresentação:</strong> 60 Cápsulas</p>",
       comoUsar: "<p>Para resultados eficazes, recomenda-se o uso contínuo com a ingestão de <strong>2 cápsulas ao dia</strong>. Siga o passo a passo para maximizar os benefícios.</p><p><strong>Uso diário:</strong> Tomar 2 cápsulas do Testo Black com água, preferencialmente 30 minutos antes do treino, para garantir uma ação constante no aumento dos níveis de testosterona e na melhoria do desempenho físico.</p><p><strong>Rotina de treinamento:</strong> Combine o uso do Testo Black com uma rotina de exercícios regulares para potencializar os efeitos do suplemento e maximizar os ganhos em força e resistência.</p><p><strong>Acompanhe os resultados:</strong> Após algumas semanas de uso contínuo, observe as melhorias na força, resistência e vitalidade geral, acompanhando a evolução do seu desempenho físico e bem-estar.</p>",
-      advertencias: "<p>Não deve ser utilizado por mulheres, sendo indicado, conforme as informações fornecidas, para uso exclusivo por homens. Não se deve utilizar Ginseng no curso de enfermidades agudas, trombose coronária, doenças cardíacas severas e hemorragias. Pessoas com hipersensibilidade nervosa, esquizofrenia ou histeria devem ter atenção especial.</p><p>Deverão ser tomados cuidados em caso de hipertensão arterial, terapias estrogênicas e diabetes. Alguns ativos podem interagir com medicamentos ou condições de saúde específicas. A administração de Tadalafil a pacientes em uso de qualquer forma de nitrato orgânico é contraindicada, pois pode potencializar os efeitos hipotensivos dos nitratos. A administração concomitante com antiácidos, como hidróxido de magnésio e hidróxido de alumínio, diminui a absorção de tadalafil.</p><p>Não deve ser usado em pacientes com insuficiência hepática ou renal grave. Tadalafil não é indicado para homens que não apresentam disfunção erétil. Pessoas com hipersensibilidade à substância não devem fazer uso do produto. Em caso de hipersensibilidade ao produto, recomenda-se descontinuar o uso e consultar o médico.</p><p>Não use o produto com o prazo de validade vencido. Manter em temperatura ambiente, entre 15 e 30ºC, protegido da luz, do calor e da umidade. Manter fora do alcance das crianças. Nunca compre um produto sem orientação de um profissional habilitado. Este produto não deve ser utilizado por mulheres grávidas sem orientação médica. O uso durante o período de amamentação também não é recomendado. Este produto não deve ser utilizado por menores de 18 anos sem orientação médica. Siga corretamente o modo de usar.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
+      advertencias: "<p>Não deve ser utilizado por mulheres, sendo indicado, conforme as informaç��es fornecidas, para uso exclusivo por homens. Não se deve utilizar Ginseng no curso de enfermidades agudas, trombose coronária, doenças cardíacas severas e hemorragias. Pessoas com hipersensibilidade nervosa, esquizofrenia ou histeria devem ter atenção especial.</p><p>Deverão ser tomados cuidados em caso de hipertensão arterial, terapias estrogênicas e diabetes. Alguns ativos podem interagir com medicamentos ou condições de saúde específicas. A administração de Tadalafil a pacientes em uso de qualquer forma de nitrato orgânico é contraindicada, pois pode potencializar os efeitos hipotensivos dos nitratos. A administração concomitante com antiácidos, como hidróxido de magnésio e hidróxido de alumínio, diminui a absorção de tadalafil.</p><p>Não deve ser usado em pacientes com insuficiência hepática ou renal grave. Tadalafil não é indicado para homens que não apresentam disfunção erétil. Pessoas com hipersensibilidade à substância não devem fazer uso do produto. Em caso de hipersensibilidade ao produto, recomenda-se descontinuar o uso e consultar o médico.</p><p>Não use o produto com o prazo de validade vencido. Manter em temperatura ambiente, entre 15 e 30ºC, protegido da luz, do calor e da umidade. Manter fora do alcance das crianças. Nunca compre um produto sem orientação de um profissional habilitado. Este produto não deve ser utilizado por mulheres grávidas sem orientação médica. O uso durante o período de amamentação também não é recomendado. Este produto não deve ser utilizado por menores de 18 anos sem orientação médica. Siga corretamente o modo de usar.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
     destaque: false,
     mostrarlancamento: false,
@@ -1391,7 +1409,7 @@ const produtos = [
   {
     id: "57",
     nome: "TESTO BLACK - 30 Cápsulas",
-    categoria: "desempenhofisico",
+    categoria: "cts",
     preco: 100.00,
     imagem: "assets/img/testo-black-30-capsulas.png",
     videos: [
@@ -1399,7 +1417,7 @@ const produtos = [
     ],
     descricao: {
       resumo: "<p>O <strong>Testo Black</strong> é uma fórmula em cápsulas desenvolvida para homens que buscam suporte à <strong>vitalidade, energia e desempenho físico e sexual</strong>, integrando diferentes componentes em uma única apresentação.</p>",
-      oQueE: "<p>O <strong>Testo Black</strong> é um produto em cápsulas composto por Epimedium Icariin, Long Jack, Ginseng Coreano e Tadalafil, desenvolvido para homens que buscam uma opção voltada ao suporte da vitalidade, disposição e desempenho.</p><p>Sua finalidade está relacionada ao <strong>suporte à libido, à produção natural de testosterona, à energia, à disposição e ao desempenho físico e sexual</strong>. Entre os componentes da fórmula, o Long Jack (Eurycoma longifolia) é associado ao suporte aos níveis de testosterona, enquanto o Ginseng Coreano é tradicionalmente utilizado como adaptógeno. O Epimedium Icariin é associado ao suporte à libido e ao desempenho sexual.</p><p>O produto é destinado a <strong>homens que buscam maior vitalidade e disposição</strong>, incluindo aqueles interessados em suporte ao desempenho físico, à força, à energia diária e ao desempenho sexual. Mulheres não devem consumir o produto.</p>",
+      oQueE: "<p>O <strong>Testo Black</strong> é um produto em cápsulas composto por Epimedium Icariin, Long Jack, Ginseng Coreano e Tadalafil, desenvolvido para homens que buscam uma opç��o voltada ao suporte da vitalidade, disposição e desempenho.</p><p>Sua finalidade está relacionada ao <strong>suporte à libido, à produção natural de testosterona, à energia, à disposição e ao desempenho físico e sexual</strong>. Entre os componentes da fórmula, o Long Jack (Eurycoma longifolia) é associado ao suporte aos níveis de testosterona, enquanto o Ginseng Coreano é tradicionalmente utilizado como adaptógeno. O Epimedium Icariin é associado ao suporte à libido e ao desempenho sexual.</p><p>O produto é destinado a <strong>homens que buscam maior vitalidade e disposição</strong>, incluindo aqueles interessados em suporte ao desempenho físico, à força, à energia diária e ao desempenho sexual. Mulheres não devem consumir o produto.</p>",
       composicao: "<ul>\n<li>EPIMEDIUM ICARIIN — 200MG</li>\n<li>LONG JACK EXTRATO SECO — 300MG</li>\n<li>GINSENG COREANO — 80MG</li>\n<li>TADALAFIL — 3MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Para resultados eficazes, recomenda-se o uso contínuo com a ingestão de <strong>2 cápsulas ao dia</strong>. Siga o passo a passo para maximizar os benefícios:</p><p><strong>Uso diário:</strong> Tomar 2 cápsulas do Testo Black com água, preferencialmente 30 minutos antes do treino, para garantir uma ação constante no aumento dos níveis de testosterona e na melhoria do desempenho físico.</p><p><strong>Rotina de treinamento:</strong> Combine o uso do Testo Black com uma rotina de exercícios regulares para potencializar os efeitos do suplemento e maximizar os ganhos em força e resistência.</p><p><strong>Acompanhe os resultados:</strong> Após algumas semanas de uso contínuo, observe as melhorias na força, resistência e vitalidade geral, acompanhando a evolução do seu desempenho físico e bem-estar.</p>",
       advertencias: "<p>Este produto contém <strong>Tadalafil 3mg</strong> em sua composição. Por se tratar de um princípio ativo de uso medicinal, seu consumo deve ser realizado somente conforme orientação de profissional de saúde. Não utilize o produto sem avaliação adequada quanto à sua indicação e ao seu uso.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
@@ -1457,7 +1475,7 @@ const produtos = [
   {
     id: "59",
     nome: "BLACK GINGER POWER PRE-TREINO- 15 Cápsulas",
-    categoria: "desempenhofisico",
+    categoria: "cts",
     preco: 120.00,
     imagem: "assets/img/black-ginger-power-pre-treino-15-capsulas.png",
     videos: [
@@ -1473,7 +1491,7 @@ const produtos = [
     destaque: false,
     mostrarlancamento: false,
     mostrarVideo: false,
-    textoParcelamento: "🎟️ Cupom válido no carrinho. ���� Consulte parcelamento no checkout",
+    textoParcelamento: "🎟️ Cupom válido no carrinho. 💳 Consulte parcelamento no checkout",
     cupomAtivo: false,
     cupomPorcentagem: 15,
     cupomCodigo: "CUPOM15OFF",
@@ -1556,7 +1574,7 @@ const produtos = [
   {
     id: "62",
     nome: "LONG JACK 200mg - 30 Cápsulas",
-    categoria: "desempenhofisico",
+    categoria: "cts",
     preco: 50.00,
     imagem: "assets/img/long-jack-200mg-30-capsulas.png",
     videos: [
@@ -1622,7 +1640,7 @@ const produtos = [
   {
     id: "65",
     nome: "PANTOGAR TURBINADO - 60 Cápsulas",
-    categoria: "beleza",
+    categoria: "cts",
     preco: 90.00,
     imagem: "assets/img/pantogar-turbinado-60-capsulas.png",
     videos: [
@@ -1952,7 +1970,7 @@ const produtos = [
   {
     id: "75",
     nome: "FÓRMULA EMAGRECEDORA - 60 Cápsulas",
-    categoria: "emagrecimento",
+    categoria: "cts",
     preco: 95.00,
     imagem: "assets/img/formula-emagrecedora-60-capsulas.png",
     videos: [
@@ -2027,7 +2045,7 @@ const produtos = [
     descricao: {
       resumo: "<p>O <strong>RHODIOLA ANSILESS</strong> combina dois ativos selecionados para oferecer suporte ao <strong>equilíbrio emocional, adaptação ao estresse e bem-estar mental</strong>, contribuindo para uma rotina com maior disposição e equilíbrio.</p>",
       oQueE: "<p>O <strong>RHODIOLA ANSILESS</strong> é uma fórmula em cápsulas que combina Rhodiola Rosea e Ansiless, dois ativos com propostas complementares voltadas ao suporte ao equilíbrio emocional e à resposta do organismo ao estresse.</p><p>Sua composição foi desenvolvida para auxiliar na <strong>adaptação ao estresse</strong>, no equilíbrio emocional e no bem-estar mental, podendo também oferecer suporte à disposição, concentração e resistência à fadiga relacionada ao estresse.</p><p>É uma opção para pessoas que enfrentam <strong>rotinas intensas, estresse ou cansaço mental</strong> e buscam complementar os cuidados relacionados ao equilíbrio emocional e ao bem-estar, sempre considerando a orientação de profissional habilitado.</p>",
-      composicao: "<ul>\n<li>RHODIOLA ROSEA — 300MG</li>\n<li>ANSILESS — 100MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
+      composicao: "<ul>\n<li>RHODIOLA ROSEA — 300MG</li>\n<li>ANSILESS — 100MG</li>\n</ul><p><strong>Apresenta��ão:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Utilizar conforme as <strong>instruções do fabricante ou orientação de profissional habilitado</strong>, respeitando a dose, a frequência e a indicação recomendadas. Não utilizar posologia diferente da orientada.</p>",
       advertencias: "<p>Pessoas com hipersensibilidade a qualquer componente da fórmula não devem fazer uso do produto. Em caso de hipersensibilidade ao produto, recomenda-se descontinuar o uso e consultar um profissional de saúde. Não use o produto com o prazo de validade vencido. Manter em temperatura ambiente, protegido da luz, do calor e da umidade, e fora do alcance das crianças.</p><p>Mulheres grávidas, pessoas em período de amamentação e menores de 18 anos devem utilizar o produto somente mediante orientação de profissional habilitado. Siga corretamente as orientações de uso. Não desaparecendo os sintomas, procure orientação médica.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
@@ -2199,7 +2217,7 @@ const produtos = [
     destaque: false,
     mostrarlancamento: false,
     mostrarVideo: false,
-    textoParcelamento: "🎟️ Cupom válido no carrinho. ��� Consulte parcelamento no checkout",
+    textoParcelamento: "🎟️ Cupom válido no carrinho. 💳 Consulte parcelamento no checkout",
     cupomAtivo: false,
     cupomPorcentagem: 0,
     cupomCodigo: "",
@@ -2249,7 +2267,7 @@ const produtos = [
   {
     id: "84",
     nome: "PROSTATA HIPERPLASIA - 30 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 70.00,
     imagem: "assets/img/prostata-hiperplasia-30-capsulas-mu3yiad2.png",
     videos: [
@@ -2356,7 +2374,7 @@ const produtos = [
     ],
     descricao: {
       resumo: "<p>O <strong>Ácido Folínico 5mg</strong> é uma apresentação de folinato, uma forma ativa relacionada ao folato (vitamina B9), destinada a situações específicas em que sua utilização seja indicada por profissional de saúde.</p>",
-      oQueE: "<p>O Ácido Folínico 5mg é um produto à base de <strong>ácido folínico (folinato)</strong>, uma forma ativa do folato, nutriente envolvido em processos importantes do organismo, incluindo a formaç��o e renovação das células.</p><p>O ácido folínico pode ser utilizado em situações específicas relacionadas ao metabolismo do folato e à formação das células sanguíneas, além de fazer parte de determinados protocolos terapêuticos sob orientação profissional.</p><p>É indicado para pessoas que tenham <strong>indicação específica para utilização de ácido folínico</strong>, conforme avaliação e orientação de médico ou outro profissional de saúde habilitado. A necessidade de uso deve considerar as condições individuais de cada pessoa.</p>",
+      oQueE: "<p>O Ácido Folínico 5mg é um produto à base de <strong>ácido folínico (folinato)</strong>, uma forma ativa do folato, nutriente envolvido em processos importantes do organismo, incluindo a formação e renovação das células.</p><p>O ácido folínico pode ser utilizado em situações específicas relacionadas ao metabolismo do folato e à formação das células sanguíneas, além de fazer parte de determinados protocolos terapêuticos sob orientação profissional.</p><p>É indicado para pessoas que tenham <strong>indicação específica para utilização de ácido folínico</strong>, conforme avaliação e orientação de médico ou outro profissional de saúde habilitado. A necessidade de uso deve considerar as condições individuais de cada pessoa.</p>",
       composicao: "<ul>\n<li>ACIDO FOLINICO — 5MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Utilize o produto <strong>conforme as instruções do fabricante</strong> ou de acordo com a orientação de um profissional de saúde. Não altere a forma de utilização recomendada sem orientação profissional.</p>",
       advertencias: "<p>O uso de ácido folínico deve ser realizado de forma responsável e, quando necessário, sob orientação de profissional de saúde. Não utilize o produto para substituir tratamentos prescritos ou para corrigir condições de saúde sem avaliação adequada. Em caso de dúvidas sobre a necessidade de utilização, procure orientação profissional.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
@@ -2447,7 +2465,7 @@ const produtos = [
   {
     id: "90",
     nome: "3M Magnésio - 60 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 80.00,
     imagem: "assets/img/3m-magnesio-60-capsulas-mu70u2hq.png",
     videos: [
@@ -2479,7 +2497,7 @@ const produtos = [
   },
   {
     id: "91",
-    nome: "Pill Food Turbinado - 90 C��psulas",
+    nome: "Pill Food Turbinado - 90 Cápsulas",
     categoria: "beleza",
     preco: 80.00,
     imagem: "assets/img/pill-food-turbinado-90-capsulas-mu8hdwsn.png",
@@ -2546,7 +2564,7 @@ const produtos = [
   {
     id: "93",
     nome: "5M MAGNÉSIO - 30 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 60.00,
     imagem: "assets/img/5m-magnesio-30-capsulas-mub0f2ia.png",
     videos: [
@@ -2555,7 +2573,7 @@ const produtos = [
     descricao: {
       resumo: "<p>O 5M MAGNÉSIO reúne diferentes formas de magnésio em uma única fórmula, contribuindo para o <strong>funcionamento muscular, neurológico e metabolismo energético</strong>.</p>",
       oQueE: "<p>O 5M MAGNÉSIO é um suplemento alimentar que combina diferentes formas de magnésio, oferecendo uma composição diversificada para complementar a ingestão desse mineral.</p><p>O magnésio participa de diversas funções do organismo, contribuindo para o <strong>funcionamento muscular e neurológico</strong>, o metabolismo energético e a manutenção do equilíbrio do organismo.</p><p>É indicado para adultos que buscam complementar a ingestão de magnésio, especialmente quando houver necessidade nutricional identificada, sempre considerando uma alimentação equilibrada e, quando necessário, <strong>orientação de um profissional de saúde</strong>.</p>",
-      composicao: "<ul>\n<li>MAGNESIO TAURATO ��� MG</li>\n<li>OXIDO DE MAGNESIO — MG</li>\n<li>DIMALATO DE MAGNESIO — MG</li>\n<li>BISGLICINATO DE MAGNESIO — MG</li>\n<li>CLORETO DE MAGNESIO PO — MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
+      composicao: "<ul>\n<li>MAGNESIO TAURATO — MG</li>\n<li>OXIDO DE MAGNESIO — MG</li>\n<li>DIMALATO DE MAGNESIO — MG</li>\n<li>BISGLICINATO DE MAGNESIO — MG</li>\n<li>CLORETO DE MAGNESIO PO — MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Utilize o produto conforme as <strong>instruções do fabricante</strong> ou de acordo com a orientação de médico, nutricionista ou outro profissional habilitado. Não altere a forma de uso recomendada.</p>",
       advertencias: "<p>Este produto deve ser utilizado como complemento à alimentação e aos hábitos saudáveis. Os benefícios podem variar de acordo com as necessidades individuais e a quantidade de magnésio efetivamente fornecida pela fórmula. <strong>Não substitua uma alimentação equilibrada nem tratamentos orientados por profissionais de saúde.</strong></p><p>As quantidades individuais das diferentes formas de magnésio não foram informadas na composição apresentada. Por isso, não é possível determinar a quantidade de magnésio elementar fornecida pelo produto.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
@@ -2622,7 +2640,7 @@ const produtos = [
       resumo: "<p>Suplemento termogênico desenvolvido para adultos saudáveis que buscam complementar sua rotina de treinos com ingredientes associados ao <strong>metabolismo energético, termogênese, disposição e controle do apetite</strong>.</p>",
       oQueE: "<p>O Abelhinha Termogênico é um suplemento alimentar em cápsulas que combina goma guar, cafeína, extrato de chá verde, capsiate, ioimbina e picolinato de cromo em uma fórmula voltada à suplementação de pessoas que praticam atividades físicas.</p><p>Sua composição reúne ingredientes associados à <strong>termogênese, energia, foco e controle do apetite</strong>, podendo complementar uma rotina que inclua alimentação equilibrada e prática regular de exercícios físicos.</p><p>É destinado a <strong>adultos saudáveis</strong> que buscam complementar seus esforços relacionados ao controle do peso, disposição para os treinos e rotina de atividade física, considerando suas necessidades individuais e orientação profissional quando necessário.</p>",
       composicao: "<ul>\n<li>GOMA GUAR — 250MG</li>\n<li>CAFEINA — 105MG</li>\n<li>CHA VERDE EXTRATO SECO — 90MG</li>\n<li>CAPSIATE — 2MG</li>\n<li>IOIMBINA CLORIDRATO — 2MG</li>\n<li>PICOLINATO DE CROMO — 200MCG</li>\n</ul><p><strong>Apresentação:</strong> 120 Cápsulas</p>",
-      comoUsar: "<p>Para resultados eficazes, recomenda-se o uso contínuo com a ingestão de <strong>4 cápsulas ao dia</strong>. Siga o passo a passo para maximizar os benefícios:</p><p><strong>Uso Diário:</strong> Tome 4 cápsulas do Termogênico Abelhinha com água, ajustando o horário de acordo com sua rotina de treinos.</p><p><strong>Caso treine no período da tarde:</strong> 2 cápsulas pela manhã e 2 cápsulas antes do treino.</p><p><strong>Caso treine no período da manhã:</strong> 2 cápsulas antes do treino e 2 cápsulas antes do café da manhã.</p><p><strong>Para treinos mais intensos:</strong> Tomar as 4 cápsulas antes do treino.</p><p><strong>Consistência:</strong> Use diariamente para garantir uma ação constante na queima de calorias, aceleração do metabolismo e melhora do desempenho físico.</p><p><strong>Acompanhe os Resultados:</strong> Com o uso contínuo, você começará a perceber melhorias na definição corporal, aumento da energia e foco durante os treinos.</p>",
+      comoUsar: "<p>Para resultados eficazes, recomenda-se o uso contínuo com a ingestão de <strong>4 cápsulas ao dia</strong>. Siga o passo a passo para maximizar os benefícios:</p><p><strong>Uso Diário:</strong> Tome 4 cápsulas do Termogênico Abelhinha com água, ajustando o horário de acordo com sua rotina de treinos.</p><p><strong>Caso treine no período da tarde:</strong> 2 cápsulas pela manhã e 2 cápsulas antes do treino.</p><p><strong>Caso treine no período da manhã:</strong> 2 cápsulas antes do treino e 2 cápsulas antes do café da manhã.</p><p><strong>Para treinos mais intensos:</strong> Tomar as 4 cápsulas antes do treino.</p><p><strong>Consistência:</strong> Use diariamente para garantir uma ação constante na queima de calorias, aceleração do metabolismo e melhora do desempenho físico.</p><p><strong>Acompanhe os Resultados:</strong> Com o uso contínuo, você começar�� a perceber melhorias na definição corporal, aumento da energia e foco durante os treinos.</p>",
       advertencias: "<p>Este produto deve ser utilizado conforme a orientação de uso indicada e não substitui uma alimentação equilibrada nem a prática de hábitos saudáveis. <strong>O uso deve considerar as necessidades individuais e a orientação de um profissional de saúde quando necessário.</strong></p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
     destaque: false,
@@ -2810,7 +2828,7 @@ const produtos = [
   {
     id: "101",
     nome: "Lipedema By Nutri - 60 Cápsulas",
-    categoria: "beleza",
+    categoria: "cts",
     preco: 50.00,
     imagem: "assets/img/lipedema-by-nutri-60-capsulas-mugyfubs.png",
     videos: [
@@ -2975,7 +2993,7 @@ const produtos = [
   {
     id: "106",
     nome: "N ACETILCISTEINA (NAC) 500mg - 60 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 50.00,
     imagem: "assets/img/n-acetilcisteina-nac-500mg-60-capsulas-mugzfgha.png",
     videos: [
@@ -3008,7 +3026,7 @@ const produtos = [
   {
     id: "107",
     nome: "ORLISTAT 120mg - 30 Cápsulas",
-    categoria: "emagrecimento",
+    categoria: "cts",
     preco: 45.00,
     imagem: "assets/img/orlistat-120mg-30-capsulas-mugznbc4.png",
     videos: [
@@ -3041,7 +3059,7 @@ const produtos = [
   {
     id: "108",
     nome: "N ACETILCISTEINA (NAC) 600mg - 60 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 60.00,
     imagem: "assets/img/n-acetilcisteina-nac-600mg-60-capsulas-muij8pek.png",
     videos: [
@@ -3217,7 +3235,7 @@ const produtos = [
       oQueE: "<p><strong>Câimbra - 30 Cápsulas</strong> é um suplemento alimentar que combina cloreto de potássio e vitamina B1 (tiamina), nutrientes relacionados a funções importantes do organismo.</p><p>Sua composição foi desenvolvida para auxiliar na <strong>manutenção do equilíbrio de eletrólitos</strong> e no adequado funcionamento muscular e nervoso. O potássio contribui para o funcionamento muscular, enquanto a vitamina B1 participa do metabolismo energético e do funcionamento do sistema nervoso.</p><p>Pode ser indicado para adultos que necessitem complementar a ingestão desses nutrientes, sempre considerando as necessidades individuais e a <strong>orientação de um profissional de saúde</strong>.</p>",
       composicao: "<ul>\n<li>CLORETO DE POTASSIO — 200MG</li>\n<li>VITAMINA B1 — 300MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Utilize o produto conforme as <strong>instruções do fabricante</strong> ou de acordo com a orientação de um profissional de saúde. Não ultrapasse a recomendação indicada na embalagem ou pelo profissional responsável.</p>",
-      advertencias: "<p>Este produto deve ser utilizado de acordo com as orientaç��es do fabricante. A necessidade de suplementação de potássio deve ser avaliada individualmente, especialmente por pessoas que apresentem alterações renais ou que façam uso de medicamentos. Em caso de dúvidas sobre a utilização do produto, procure orientação de um profissional de saúde.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
+      advertencias: "<p>Este produto deve ser utilizado de acordo com as orientações do fabricante. A necessidade de suplementação de potássio deve ser avaliada individualmente, especialmente por pessoas que apresentem alterações renais ou que façam uso de medicamentos. Em caso de dúvidas sobre a utilização do produto, procure orientação de um profissional de saúde.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
     destaque: false,
     mostrarlancamento: false,
@@ -3470,7 +3488,7 @@ const produtos = [
   {
     id: "121",
     nome: "ENZIMAS DIGESTIVAS - 60 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 80.00,
     imagem: "assets/img/enzimas-digestivas-60-capsulas-mupgu2vv.png",
     videos: [
@@ -3511,7 +3529,7 @@ const produtos = [
     ],
     descricao: {
       resumo: "<p>PeptiStrong® 2,4g com sabor Cappuccino é um suplemento nutricional desenvolvido para oferecer <strong>suporte à força, recuperação muscular e desempenho físico</strong> em um único sachê ao dia.</p>",
-      oQueE: "<p>PeptiStrong® é um ingrediente patenteado composto por <strong>peptídeos bioativos</strong> obtidos por hidrólise enzimática seletiva da proteína da fava, desenvolvido com o auxílio de inteligência artificial para oferecer suporte ao metabolismo muscular.</p><p>O produto auxilia na <strong>redução da degradação de proteínas musculares</strong> e na inflamação induzida pelo exercício, contribuindo para a recuperação muscular, o aumento de força e o desempenho esportivo. Também pode ser utilizado como suporte nutricional em situações como sarcopenia, dinapenia e miopatias, sempre com acompanhamento profissional.</p><p>É indicado para <strong>adultos que buscam suporte à manutenção e recuperação da função muscular</strong>, incluindo praticantes de atividade física, atletas e pessoas que necessitam de suporte nutricional em situações de maior demanda muscular, como no período pré e pós-cirúrgico, após imobilização ou durante o envelhecimento. Também pode ser utilizado como complemento nutricional por pessoas com redução da massa ou da força muscular, sempre sob orientação de um médico ou nutricionista.</p>",
+      oQueE: "<p>PeptiStrong® é um ingrediente patenteado composto por <strong>peptídeos bioativos</strong> obtidos por hidrólise enzimática seletiva da proteína da fava, desenvolvido com o aux��lio de inteligência artificial para oferecer suporte ao metabolismo muscular.</p><p>O produto auxilia na <strong>redução da degradação de proteínas musculares</strong> e na inflamação induzida pelo exercício, contribuindo para a recuperação muscular, o aumento de força e o desempenho esportivo. Também pode ser utilizado como suporte nutricional em situações como sarcopenia, dinapenia e miopatias, sempre com acompanhamento profissional.</p><p>É indicado para <strong>adultos que buscam suporte à manutenção e recuperação da função muscular</strong>, incluindo praticantes de atividade física, atletas e pessoas que necessitam de suporte nutricional em situações de maior demanda muscular, como no período pré e pós-cirúrgico, após imobilização ou durante o envelhecimento. Também pode ser utilizado como complemento nutricional por pessoas com redução da massa ou da força muscular, sempre sob orientação de um médico ou nutricionista.</p>",
       composicao: "<ul>\n<li>PeptiStrong — 2,4g</li>\n<li>Sabor Cappuccino — 7g</li>\n</ul><p><strong>Apresentação:</strong> 30 Sachês</p>",
       comoUsar: "<p>Solubilizar <strong>1 sachê em 150ml de água</strong> e tomar 1 vez ao dia. Consumir imediatamente após o preparo.</p>",
       advertencias: "<p>Utilize o produto conforme a orientação de uso indicada. Em situações que necessitem de acompanhamento profissional, recomenda-se orientação de médico ou nutricionista.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
@@ -3701,7 +3719,7 @@ const produtos = [
   {
     id: "128",
     nome: "IMUNO PRO - 30 Cápsulas",
-    categoria: "desempenhofisico",
+    categoria: "cts",
     preco: 80.00,
     imagem: "assets/img/imuno-pro-30-capsulas-muwm6c6s.png",
     videos: [
@@ -4270,7 +4288,7 @@ const produtos = [
     ],
     descricao: {
       resumo: "<p>Defesas Naturais é uma fórmula nutricional com <strong>vitamina C, zinco, selênio e beta-glucana</strong>, desenvolvida para complementar a rotina de cuidados com o organismo e fornecer nutrientes associados ao funcionamento adequado do sistema imunológico.</p>",
-      oQueE: "<p>Defesas Naturais é um suplemento alimentar em cápsulas que reúne vitamina C, zinco quelato, selênio quelato e beta-glucana em uma composição voltada ao <strong>suporte nutricional das defesas do organismo</strong>.</p><p>Sua finalidade é complementar a ingestão de nutrientes importantes para o funcionamento normal do sistema imunológico, contribuindo para uma rotina de <strong>cuidado, equilíbrio e manutenção do bem-estar</strong>.</p><p>É indicado para pessoas que desejam complementar a alimentação com nutrientes relacionados ao funcionamento normal do sistema imunológico, especialmente aquelas que buscam manter uma <strong>rotina de cuidados com a saúde e o bem-estar</strong>.</p>",
+      oQueE: "<p>Defesas Naturais é um suplemento alimentar em cápsulas que reúne vitamina C, zinco quelato, selênio quelato e beta-glucana em uma composição voltada ao <strong>suporte nutricional das defesas do organismo</strong>.</p><p>Sua finalidade é complementar a ingestão de nutrientes importantes para o funcionamento normal do sistema imunológico, contribuindo para uma rotina de <strong>cuidado, equilíbrio e manutenção do bem-estar</strong>.</p><p>É indicado para pessoas que desejam complementar a alimenta��ão com nutrientes relacionados ao funcionamento normal do sistema imunológico, especialmente aquelas que buscam manter uma <strong>rotina de cuidados com a saúde e o bem-estar</strong>.</p>",
       composicao: "<ul>\n<li>Vitamina C — MG</li>\n<li>Zinco Quelato — MG</li>\n<li>Selênio Quelato — MCG</li>\n<li>Beta-glucana — MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Utilize o produto conforme as <strong>instruções do fabricante</strong> presentes na embalagem ou de acordo com a orientação de um profissional habilitado. Não ultrapasse a recomendação indicada.</p>",
       advertencias: "<p>Este produto é um suplemento alimentar e não substitui uma alimentação equilibrada nem hábitos de vida saudáveis. Mantenha fora do alcance de crianças. Em caso de dúvidas sobre o uso, procure orientação de um profissional de saúde.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
@@ -4537,7 +4555,7 @@ const produtos = [
       oQueE: "<p>O <strong>MELASMA ADVANCED</strong> é uma fórmula de uso oral que combina diferentes ativos em uma composição desenvolvida para integrar uma rotina de cuidados voltada à pele.</p><p>Sua finalidade é oferecer <strong>suporte complementar aos cuidados da pele</strong>, reunindo ativos selecionados em uma fórmula de tratamento para pessoas que buscam uma abordagem oral associada à rotina de cuidados com o melasma.</p><p>Pode ser indicado para pessoas que buscam <strong>um protocolo de cuidados mais completo</strong> para a pele e desejam utilizar uma fórmula oral como parte de uma estratégia de tratamento, conforme orientação de profissional habilitado.</p>",
       composicao: "<ul>\n<li>PICNOGENOL — MG</li>\n<li>VIT C — MG</li>\n<li>OLI OLA — MG</li>\n<li>LICOPENO — MG</li>\n<li>ACIDO TRANEXAMICO — MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Utilize o produto conforme as <strong>instruções do fabricante</strong> ou de acordo com a orientação de um profissional habilitado. Não altere a forma de uso recomendada.</p>",
-      advertencias: "<p>Uso conforme orientação do fabricante ou de profissional habilitado. Este produto não substitui uma alimentação equilibrada nem os cuidados habituais com a pele. Em caso de d��vidas sobre o uso, procure orientação profissional.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
+      advertencias: "<p>Uso conforme orientação do fabricante ou de profissional habilitado. Este produto não substitui uma alimentação equilibrada nem os cuidados habituais com a pele. Em caso de dúvidas sobre o uso, procure orientação profissional.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
     destaque: false,
     mostrarlancamento: false,
@@ -4674,7 +4692,7 @@ const produtos = [
     destaque: false,
     mostrarlancamento: false,
     mostrarVideo: false,
-    textoParcelamento: "🎟️ Cupom válido no carrinho. 💳 Consulte parcelamento no checkout",
+    textoParcelamento: "����️ Cupom válido no carrinho. 💳 Consulte parcelamento no checkout",
     cupomAtivo: false,
     cupomPorcentagem: 0,
     cupomCodigo: "",
@@ -4790,7 +4808,7 @@ const produtos = [
   {
     id: "161",
     nome: "LIPEDEMA TINTURA - Solução 60ml",
-    categoria: "saude",
+    categoria: "cts",
     preco: 40.00,
     imagem: "assets/img/lipedema-tintura-solucao-60ml-mvpin485.png",
     videos: [
@@ -4823,7 +4841,7 @@ const produtos = [
   {
     id: "162",
     nome: "LIPEDEMA PRO BEAUTY - 30 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 150.00,
     imagem: "assets/img/lipedema-pro-beauty-30-capsulas-mvpixnls.png",
     videos: [
@@ -4832,7 +4850,7 @@ const produtos = [
     descricao: {
       resumo: "<p>O <strong>LIPEDEMA PRO BEAUTY – 30 Cápsulas</strong> combina nutrientes, vitaminas e compostos bioativos selecionados para integrar estratégias de cuidado nutricional, suporte ao metabolismo e proteção antioxidante. Uma fórmula que pode ser avaliada como complemento de um plano individualizado de cuidados relacionados ao lipedema, com orientação profissional.</p>",
       oQueE: "<p>O <strong>LIPEDEMA PRO BEAUTY</strong> é uma fórmula em cápsulas que reúne ômega 3, ácido alfa-lipoico, hesperidina, vitaminas B3 e B6, trans-resveratrol, astaxantina, curcumina, piperina e outros ingredientes. Sua composição combina componentes estudados por suas propriedades antioxidantes e por sua participação em diferentes processos metabólicos do organismo.</p><p>A fórmula foi desenvolvida para integrar estratégias de <strong>suporte nutricional, metabolismo energético e proteção antioxidante</strong>. Seus componentes apresentam funções distintas no organismo, mas não há evidências clínicas suficientes para afirmar que essa combinação trata o lipedema, reduz o tecido adiposo característico da condição ou impede sua progressão.</p><p>O produto pode ser considerado por <strong>adultos que buscam complementar seus cuidados nutricionais</strong>, inclusive no contexto de um plano individualizado para pessoas com lipedema, desde que haja avaliação de um profissional habilitado. A indicação deve considerar as necessidades individuais, as condições de saúde e os medicamentos utilizados.</p>",
-      composicao: "<ul>\n  <li>OMEGA 3 PO — MG</li>\n  <li>DRENOW C — MG</li>\n  <li>ACIDO ALFA LIPOICO — MG</li>\n  <li>HESPERIDINA — MG</li>\n  <li>VIT B6 — MG</li>\n  <li>VIT B3 — MG</li>\n  <li>TRANS RESVERATROL EXTRATO �� MG</li>\n  <li>ASTAXANTINA — MG</li>\n  <li>DIMPLESS — MG</li>\n  <li>CURCUMINA — MG</li>\n  <li>PIPERINA — MG</li>\n  <li>MAGNESIO GLICIL-GLUTAMINA — MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
+      composicao: "<ul>\n  <li>OMEGA 3 PO — MG</li>\n  <li>DRENOW C — MG</li>\n  <li>ACIDO ALFA LIPOICO — MG</li>\n  <li>HESPERIDINA — MG</li>\n  <li>VIT B6 — MG</li>\n  <li>VIT B3 — MG</li>\n  <li>TRANS RESVERATROL EXTRATO — MG</li>\n  <li>ASTAXANTINA — MG</li>\n  <li>DIMPLESS — MG</li>\n  <li>CURCUMINA — MG</li>\n  <li>PIPERINA — MG</li>\n  <li>MAGNESIO GLICIL-GLUTAMINA — MG</li>\n</ul><p><strong>Apresentação:</strong> 30 Cápsulas</p>",
       comoUsar: "<p>Utilize o produto conforme as instruções do fabricante ou a orientação de um profissional habilitado. A dose, a frequência e a duração do uso devem ser definidas de acordo com a formulação e as necessidades individuais. <strong>Não utilize por conta própria sem verificar a adequação da composição.</strong></p>",
       advertencias: "<p>Produto destinado ao uso conforme orientação profissional. Informe ao profissional responsável sobre medicamentos em uso, suplementos e condições de saúde preexistentes. A piperina pode interferir no metabolismo de determinados medicamentos. Gestantes, lactantes e pessoas em tratamento médico devem consultar um profissional habilitado antes de utilizar o produto. Mantenha fora do alcance de crianças e siga as orientações de conservação do fabricante. Este produto não substitui uma alimentação equilibrada, a avaliação médica ou o acompanhamento específico do lipedema.</p><p>SE PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO. Os resultados e indicações referentes ao uso desse produto foram avaliados e comprovados pelo fabricante deste insumo farmacêutico. Não garantimos os resultados descritos, estes variam de pessoa para pessoa dependendo de diversos fatores como alimentação, prática de exercícios físicos, presença de outras patologias, bem como, o uso correto do produto conforme descrito na posologia.</p>"
     },
@@ -4856,7 +4874,7 @@ const produtos = [
   {
     id: "163",
     nome: "KIT LIPEDEMA PRO BEAUTY - 30 Cápsulas + LIPEDEMA TINTURA - Solução 60ml",
-    categoria: "saude",
+    categoria: "cts",
     preco: 160.00,
     imagem: "assets/img/kit-lipedema-pro-beauty-30-capsulas-lipedema-tintura-solucao-60ml-mvpjrt6t.png",
     videos: [
@@ -4922,7 +4940,7 @@ const produtos = [
   {
     id: "165",
     nome: "KIT KSM-66 300mg - 30 Cápsulas + TESTO BLACK - 30 Cápsulas",
-    categoria: "saude",
+    categoria: "cts",
     preco: 125.00,
     imagem: "assets/img/kit-ksm-66-300mg-30-capsulas-testo-black-30-capsulas-mvpkoq77.png",
     videos: [
