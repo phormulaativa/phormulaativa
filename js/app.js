@@ -113,8 +113,6 @@ const bannersIntermediarios = [
        { src: "assets/adsmeio/bloome1.png", alt: "bloome 1" },
        { src: "assets/adsmeio/bloome2.png", alt: "bloome 2" },
        { src: "assets/adsmeio/bloome3.png", alt: "bloome 3" },
-       { src: "assets/adsmeio/bloome4.png", alt: "bloome 4" },
-       { src: "assets/adsmeio/bloome5.png", alt: "bloome 5" },
        { src: "assets/adsmeio/bloome6.png", alt: "bloome 6" }
      ]
    },
