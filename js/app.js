@@ -187,7 +187,7 @@ const bannersIntermediarios = [
 
 
   {
-     afterCategory: "CTS",
+     afterCategory: "cts",
      random: true,                    // ← true = embaralha | false = mantém a ordem
      imagens: [
        { src: "assets/adsmeio/ioimbinacafeinacitrusmeio.png", alt: "ioimbina cafeina citrus" },
