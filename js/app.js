@@ -160,11 +160,10 @@ const bannersIntermediarios = [
        { src: "assets/adsmeio/d3k2.png", alt: "Vitamina D3 + K2" },
        { src: "assets/adsmeio/rhodiola2.png", alt: "Rhodiola" },
        { src: "assets/adsmeio/propolis2.png", alt: "Própolis" },
-       { src: "assets/adsmeio/pillfoodturbinado.png", alt: "Pill Food Turbinado" },
        { src: "assets/adsmeio/Peptistrongmeio.png", alt: "Peptistrong Capuccino" },
        { src: "assets/adsmeio/mitburn.png", alt: "Mitburn" },
-       { src: "assets/adsmeio/Peptistrongfv.png", alt: "Peptistrong FV" },
-       { src: "assets/adsmeio/magnesioinositol.png", alt: "Magnésio Inositol Relax" }
+       { src: "assets/adsmeio/Peptistrongfv.png", alt: "Peptistrong FV" }
+       
               
      ]
    },
@@ -179,12 +178,27 @@ const bannersIntermediarios = [
        { src: "assets/adsmeio/50mais.png", alt: "50 + Suplemento" },
        { src: "assets/adsmeio/retinol.png", alt: "8:1 Retinol" },
        { src: "assets/adsmeio/phormulavet.png", alt: "Biscoito Veterinário" },
-       { src: "assets/adsmeio/ProGofrutasvermelhas.png", alt: "ProGo" },
-       { src: "assets/adsmeio/orlistat.png", alt: "Orlistat" },
-       { src: "assets/adsmeio/magnesioglicinato.png", alt: "Magnésio Glicinato" }
+       { src: "assets/adsmeio/ProGofrutasvermelhas.png", alt: "ProGo" }
+             
                      
      ]
    },
+
+
+
+  {
+     afterCategory: "CTS",
+     random: true,                    // ← true = embaralha | false = mantém a ordem
+     imagens: [
+       { src: "assets/adsmeio/ioimbinacafeinacitrusmeio.png", alt: "ioimbina cafeina citrus" },
+       { src: "assets/adsmeio/magnesioglicinato.png", alt: "Magnésio Glicinato" },
+       { src: "assets/adsmeio/magnesioinositol.png", alt: "Magnésio Inositol Relax" },
+       { src: "assets/adsmeio/pillfoodturbinado.png", alt: "Pill Food Turbinado" },
+       { src: "assets/adsmeio/orlistat.png", alt: "Orlistat" }
+     ]
+   },
+
+  
 
   // Exemplo com 1 imagem só:
   // {
