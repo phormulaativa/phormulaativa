@@ -194,6 +194,7 @@ const bannersIntermediarios = [
        { src: "assets/adsmeio/magnesioglicinato.png", alt: "Magnésio Glicinato" },
        { src: "assets/adsmeio/magnesioinositol.png", alt: "Magnésio Inositol Relax" },
        { src: "assets/adsmeio/pillfoodturbinado.png", alt: "Pill Food Turbinado" },
+       { src: "assets/adsmeio/pureway-c-500mg-60-dosesmeio.png", alt: "Pureway-c-500mg" },
        { src: "assets/adsmeio/orlistat.png", alt: "Orlistat" }
      ]
    },
