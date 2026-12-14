@@ -192,6 +192,8 @@ const bannersIntermediarios = [
      random: true,                    // ← true = embaralha | false = mantém a ordem
      imagens: [
        { src: "assets/adsmeio/ioimbinacafeinacitrusmeio.png", alt: "ioimbina cafeina citrus" },
+       { src: "assets/adsmeio/Drenolipo_SaúdeEquilíbrioeVitalidadeMEIO.png", alt: "DrenoLipo" },
+       { src: "assets/adsmeio/Lipobalance_saúdeemequilíbrioMEIO.png", alt: "LipoBalance" },
        { src: "assets/adsmeio/magnesioglicinato.png", alt: "Magnésio Glicinato" },
        { src: "assets/adsmeio/magnesioinositol.png", alt: "Magnésio Inositol Relax" },
        { src: "assets/adsmeio/pillfoodturbinado.png", alt: "Pill Food Turbinado" },
