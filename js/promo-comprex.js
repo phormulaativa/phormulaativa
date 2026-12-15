@@ -164,7 +164,7 @@ function obterMensagemTagPromoCompreX(produto) {
       currency: 'BRL'
     });
 
-  return `Compre ${promo.qtd}, segunda unidade por ${precoFmt}`;
+  return `Compre ${promo.qtd}, unidade adicional por ${precoFmt}`;
 }
 
 function htmlBadgePromoCompreX(produto) {
