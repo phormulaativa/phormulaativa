@@ -205,7 +205,7 @@ function renderCart() {
 
     let qtdLabel = `${item.quantidade}`;
     if (calc.unidadesPromo > 0) {
-      qtdLabel = `${calc.totalUnidades} (${item.quantidade} + ${calc.unidadesPromo} promo)`;
+      qtdLabel = `${calc.totalUnidades} (${calc.quantidadePaga} integral + ${calc.unidadesPromo} promocional)`;
     }
 
     return `
