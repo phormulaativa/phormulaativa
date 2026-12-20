@@ -113,7 +113,11 @@ const bannersIntermediarios = [
        { src: "assets/adsmeio/bloome1.png", alt: "bloome 1" },
        { src: "assets/adsmeio/bloome2.png", alt: "bloome 2" },
        { src: "assets/adsmeio/bloome3.png", alt: "bloome 3" },
-       { src: "assets/adsmeio/bloome6.png", alt: "bloome 6" }
+       { src: "assets/adsmeio/bloome6.png", alt: "bloome 6" },
+       { src: "assets/adsmeio/biliflow-acido-ursodesoxicolico-150-mg-30-capsulas-mxvqefunMEIO.png", alt: "BiliFlow" },
+       { src: "assets/adsmeio/metabolic-care-22-suporte-nutricional-e-metabolico-30-capsulas-mxvprpb2MEIO.png", alt: "Metabolic Care 22" }
+
+       
      ]
    },
 
